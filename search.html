@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f5">
+  <title>Search results · Pandabuy Spreadsheet</title>
+  <style>
+    :root{--ink:#17211b;--muted:#727b74;--line:#e9ece7;--lime:#b8f36b;--paper:#fff;--wash:#f7f8f5;--green:#244b30}*{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.topbar{height:72px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,24px)}.brand{display:flex;align-items:center;gap:11px;font-size:18px;font-weight:850}.brand img{width:34px;height:34px;border-radius:11px;object-fit:cover}.toplinks{display:flex;gap:20px;align-items:center;color:#47534a;font-size:13px;font-weight:700}.toplinks a:hover{color:#57852b}.page{max-width:1240px;margin:0 auto;padding:38px 24px 80px}.searchbox{max-width:790px;margin:0 auto 42px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px;box-shadow:0 12px 35px #1527150b}.searchrow{display:flex;gap:10px}.searchrow input{min-width:0;flex:1;border:1px solid #e5e9e1;border-radius:12px;padding:14px 17px;font:inherit;font-size:14px;outline:none}.searchrow input:focus{border-color:#9bce62;box-shadow:0 0 0 3px #b8f3632b}.searchrow button{border:0;border-radius:12px;background:var(--lime);padding:0 23px;font-size:13px;font-weight:800;cursor:pointer}.searchrow button:hover{background:#a8e754}.heading{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:18px}.heading h1{margin:0;font-size:clamp(28px,4vw,40px);letter-spacing:-1.4px}.heading p{margin:8px 0 0;color:var(--muted);font-size:13px}.heading a{border:1px solid var(--line);border-radius:10px;background:#fff;padding:10px 14px;color:#52624f;font-size:12px;font-weight:750;white-space:nowrap}.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}.card{overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:15px;transition:.2s}.card:hover{transform:translateY(-3px);box-shadow:0 12px 26px #172b1710}.photo-wrap{aspect-ratio:1;background:#fff;position:relative}.photo{width:100%;height:100%;object-fit:cover;display:block}.badge{position:absolute;left:10px;top:10px;border:1px solid #ffffffb0;background:#ffffffd9;border-radius:99px;padding:6px 9px;font-size:10px;font-weight:800}.body{padding:13px 12px 14px}.body h2{margin:0 0 6px;font-size:13px;line-height:1.4;min-height:36px}.category{margin:0;color:var(--muted);font-size:11px}.rating{margin:8px 0 5px;color:#edaa18;font-size:13px}.price{font-size:15px;font-weight:800}.open{display:inline-block;margin-top:10px;color:#4f7a2e;font-size:11px;font-weight:800}.empty{display:none;padding:42px;border:1px dashed #d5ddd3;border-radius:16px;background:#fff;text-align:center;color:var(--muted)}.empty.show{display:block}.pager{display:flex;justify-content:center;align-items:center;gap:12px;margin:30px 0}.pager button{border:1px solid var(--line);border-radius:9px;background:#fff;padding:10px 15px;font-weight:750;cursor:pointer}.pager button:disabled{opacity:.45;cursor:default}.pager span{color:var(--muted);font-size:12px}.footer{border-top:1px solid var(--line);padding:22px max(5vw,24px);color:#8a918a;font-size:11px;background:#fff}.discord-float{position:fixed;right:22px;bottom:24px;z-index:30;width:48px;height:48px;display:grid;place-items:center;border-radius:15px;background:#5865f2;color:#fff;box-shadow:0 8px 22px #20254530;transition:transform .2s,box-shadow .2s}.discord-float:hover{transform:translateY(-3px);box-shadow:0 12px 26px #20254545}.discord-float svg{width:27px;height:27px;display:block}@media(max-width:980px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:640px){.topbar{height:62px}.toplinks{gap:12px;font-size:12px}.toplinks a:nth-child(2){display:none}.page{padding:26px 16px 60px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.heading{align-items:flex-start;flex-direction:column}.searchbox{margin-bottom:32px}.searchrow button{padding:0 16px}}
+  </style>
+</head>
+<body>
+  <a class="discord-float" href="https://discord.gg/qDzHVyTPza" target="_blank" rel="noopener noreferrer" aria-label="Join our Discord server"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.7 5.2a17.8 17.8 0 0 0-4.4-1.4l-.5 1a16.5 16.5 0 0 0-5.6 0l-.5-1a17.8 17.8 0 0 0-4.4 1.4C1.5 9.3.8 13.4 1.2 17.4a18 18 0 0 0 5.4 2.7l1.2-2a11.7 11.7 0 0 1-1.9-.9l.5-.4a12.8 12.8 0 0 0 11.2 0l.5.4a11.7 11.7 0 0 1-1.9.9l1.2 2a18 18 0 0 0 5.4-2.7c.5-4.7-.8-8.8-3.1-12.2ZM8.8 14.9c-1.1 0-2-.9-2-2.1s.9-2.1 2-2.1 2 .9 2 2.1-.9 2.1-2 2.1Zm6.4 0c-1.1 0-2-.9-2-2.1s.9-2.1 2-2.1 2 .9 2 2.1-.9 2.1-2 2.1Z"/></svg></a>
+  <header class="topbar"><a class="brand" href="index.html"><img src="logo.jpg" alt="">pandabuy</a><nav class="toplinks"><a href="index.html">Home</a><a href="index.html?category=all#finds">All products</a></nav></header>
+  <main class="page">
+    <form class="searchbox" id="searchForm"><div class="searchrow"><input id="query" type="search" placeholder="Search items, brands, or ideas…" aria-label="Search finds"><button type="submit">Search</button></div></form>
+    <div class="heading"><div><h1 id="title">Search results</h1><p id="count"></p></div><a href="index.html">← Back to home</a></div>
+    <div class="empty" id="empty">No products match your search. Try another keyword.</div>
+    <section class="grid" id="results" aria-live="polite"></section>
+    <div class="pager" id="pager"></div>
+  </main>
+  <footer class="footer">© Pandabuy Spreadsheet 2026 · Curated for curiosity</footer>
+  <script src="data/products.js"></script>
+  <script>
+    const products = window.KAKOBUY_PRODUCTS || [];
+    const pageSize = 48;
+    const params = new URLSearchParams(location.search);
+    const queryInput = document.querySelector('#query');
+    const resultGrid = document.querySelector('#results');
+    const emptyState = document.querySelector('#empty');
+    const resultPager = document.querySelector('#pager');
+    let query = (params.get('q') || '').trim();
+    let page = Math.max(1, Number(params.get('page')) || 1);
+    const labels = {shoes:'Shoes','t-shirts':'T-Shirts',hoodies:'Hoodies',jackets:'Jackets',pants:'Pants / Shorts',headwear:'Headwear',sets:'Sets',underwear:'Underwear',jersey:'Jersey',accessories:'Accessories',other:'Other stuff',glasses:'Glasses',watches:'Watches',bricks:'Bricks',perfume:'Perfume'};
+    function safe(value){return String(value ?? '').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));}
+    function imageFor(product){return /^img\/products\/[\w.-]+\.webp$/i.test(String(product.image||''))?'https://kakobuyqcsheets.com/'+product.image:'categories/all-product.jpg';}
+    function detailUrl(product){return `index.html?${new URLSearchParams({category:product.category,item:product.id})}`;}
+    function matches(){const term=query.toLocaleLowerCase();return products.filter(product=>[product.title,product.collection,product.category,labels[product.category]].filter(Boolean).join(' ').toLocaleLowerCase().includes(term));}
+    function render(){
+      const matching=matches();
+      const pages=Math.max(1,Math.ceil(matching.length/pageSize));
+      page=Math.min(page,pages);
+      const start=(page-1)*pageSize;
+      const visible=matching.slice(start,start+pageSize);
+      document.title=`${query?`Search: ${query}`:'All products'} · Pandabuy Spreadsheet`;
+      document.querySelector('#title').textContent=query?`Results for “${query}”`:'All products';
+      document.querySelector('#count').textContent=matching.length?`Showing ${start+1}–${Math.min(start+pageSize,matching.length)} of ${matching.length.toLocaleString()} results`:'No matching products';
+      queryInput.value=query;
+      resultGrid.innerHTML=visible.map(product=>{
+        const category=labels[product.category]||product.category||'Find';
+        const price=Number.isFinite(Number(product.price))?`$${Number(product.price).toFixed(2)}`:'—';
+        const rating=Number.isFinite(Number(product.rating))?`<div class="rating">★ ${Number(product.rating).toFixed(1)}</div>`:'';
+        const image=imageFor(product);
+        return `<article class="card"><a href="${detailUrl(product)}"><div class="photo-wrap"><img class="photo" src="${safe(image)}" alt="${safe(product.title)}" loading="lazy" onerror="this.onerror=null;this.src='categories/all-product.jpg'"><span class="badge">${product.qc?'QC photos':safe(category)}</span></div><div class="body"><h2>${safe(product.title)}</h2><p class="category">${safe(category)}</p>${rating}<div class="price">${price}</div><span class="open">View details →</span></div></a></article>`;
+      }).join('');
+      emptyState.classList.toggle('show',matching.length===0);
+      resultPager.innerHTML=matching.length>pageSize?`<button type="button" id="previous" ${page<=1?'disabled':''}>← Previous</button><span>Page ${page} of ${pages}</span><button type="button" id="next" ${page>=pages?'disabled':''}>Next →</button>`:'';
+      document.querySelector('#previous')?.addEventListener('click',()=>changePage(page-1));
+      document.querySelector('#next')?.addEventListener('click',()=>changePage(page+1));
+    }
+    function changePage(nextPage){page=nextPage;const next=new URL(location.href);next.searchParams.set('page',String(page));history.pushState({},'',next);render();window.scrollTo({top:0,behavior:'smooth'});}
+    document.querySelector('#searchForm').addEventListener('submit',event=>{event.preventDefault();const next=new URL('search.html',location.href);next.searchParams.set('q',queryInput.value.trim());location.href=next.href;});
+    window.addEventListener('popstate',()=>{const state=new URLSearchParams(location.search);query=(state.get('q')||'').trim();page=Math.max(1,Number(state.get('page'))||1);render();});
+    render();
+  </script>
+</body>
+</html>

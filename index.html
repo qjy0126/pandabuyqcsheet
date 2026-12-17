@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f5">
+  <title>Pandabuy Spreadsheet 2026</title>
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <style>
+    :root{--ink:#17211b;--muted:#727b74;--line:#e9ece7;--lime:#b8f36b;--paper:#fff;--wash:#f7f8f5;--green:#244b30}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--wash);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}button{font:inherit}.topbar{height:72px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,24px);position:sticky;top:0;z-index:5}.brand{display:flex;align-items:center;gap:11px;font-size:18px;font-weight:850;letter-spacing:-.5px}.brandmark{width:34px;height:34px;border-radius:11px;object-fit:cover;display:block;background:#c6f56a}.nav{display:flex;align-items:center;gap:27px;font-size:13px;font-weight:650;color:#47534a}.nav a:hover{color:#57852b}.lang{border:1px solid var(--line);border-radius:99px;padding:9px 14px;background:#fff;font-size:12px;font-weight:700}
+    .hero{padding:76px 24px 64px;text-align:center;background:radial-gradient(ellipse at 12% 3%,#edf8df 0,transparent 32%),radial-gradient(ellipse at 90% 12%,#e3f4ec 0,transparent 30%),linear-gradient(180deg,#fff 0%,#f7f9f5 100%);border-bottom:1px solid var(--line)}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border-radius:99px;background:#f0f8e7;color:#547830;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase}.eyebrow i{display:block;width:7px;height:7px;border-radius:50%;background:#8fcd43}.hero h1{max-width:980px;margin:23px auto 16px;font-size:clamp(36px,6vw,72px);line-height:.99;letter-spacing:-.055em;font-weight:850}.hero h1 span{color:#6b9c3d}.hero p{max-width:660px;margin:0 auto;color:var(--muted);font-size:16px;line-height:1.75}.pills{max-width:870px;margin:30px auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.pill{border:1px solid #e5e9e1;background:#fff;border-radius:99px;padding:11px 16px;font-size:13px;font-weight:700;transition:.2s;cursor:pointer}.pill:hover,.pill.active{background:var(--lime);border-color:var(--lime);color:#203018;transform:translateY(-1px)}
+    main{max-width:1240px;margin:0 auto;padding:36px 24px 90px}.searchbox{max-width:790px;margin:-1px auto 35px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px;box-shadow:0 12px 35px #1527150b}.searchrow{display:flex;gap:10px}.searchrow input{min-width:0;flex:1;border:1px solid #e5e9e1;border-radius:12px;padding:14px 17px;font:inherit;font-size:14px;outline:none}.searchrow input:focus{border-color:#9bce62;box-shadow:0 0 0 3px #b8f3632b}.searchrow button{border:0;border-radius:12px;background:var(--lime);padding:0 23px;font-size:13px;font-weight:800;cursor:pointer}.searchrow button:hover{background:#a8e754}.suggestions{padding:11px 7px 1px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px}.suggestions span{font-size:11px;color:#899189;margin-right:3px}.suggestions button{border:0;border-radius:99px;background:#f2f7ed;padding:7px 11px;font-size:11px;font-weight:700;color:#46553e;cursor:pointer}.sectionhead{display:flex;align-items:end;justify-content:space-between;margin:28px 0 17px}.sectionhead h2{font-size:23px;margin:0;letter-spacing:-.7px}.sectionhead p{margin:6px 0 0;font-size:13px;color:var(--muted)}.viewall{border:0;background:none;font-size:12px;font-weight:750;color:#5f8738;cursor:pointer}.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.2s}.card:hover{transform:translateY(-3px);box-shadow:0 12px 26px #172b1710}.cardart{height:auto;aspect-ratio:1;display:grid;place-items:center;position:relative;overflow:hidden}.cardart:after{content:"";position:absolute;width:170px;height:170px;border:1px solid #ffffff90;border-radius:50%;right:-25px;top:-83px;pointer-events:none}.art1{background:linear-gradient(135deg,#e8efdc,#ccdcb8)}.art2{background:linear-gradient(135deg,#eee9e1,#d8cec0)}.art3{background:linear-gradient(135deg,#e4eceb,#c6d9d3)}.art4{background:linear-gradient(135deg,#f2e8e7,#e3c9c4)}.art5{background:linear-gradient(135deg,#eeead9,#dbd2ad)}.art6{background:linear-gradient(135deg,#e6e8ef,#c8ccda)}.emoji{font-size:65px;filter:drop-shadow(0 12px 10px #172b1720);transform:rotate(-7deg)}.badge{position:absolute;top:13px;left:13px;border:1px solid #ffffffb0;background:#ffffffc9;backdrop-filter:blur(6px);border-radius:99px;padding:6px 9px;font-size:10px;font-weight:800;white-space:nowrap}.heart{position:absolute;right:13px;top:12px;width:30px;height:30px;border:0;border-radius:50%;background:#ffffffc9;font-size:15px;cursor:pointer}.cardbody{padding:15px 16px 16px}.cardbody h3{margin:0 0 7px;font-size:15px;letter-spacing:-.2px}.cardbody p{margin:0;color:var(--muted);font-size:12px}.cardfoot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid #f0f1ee;font-size:11px;color:#838c83}.cardfoot span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.open{border:0;background:none;padding:0;font-weight:800;color:#4f7a2e;white-space:nowrap;flex-shrink:0;cursor:pointer}.empty{display:none;margin:8px 0 24px;padding:28px;border:1px dashed #d5ddd3;border-radius:16px;background:#fff;text-align:center;color:var(--muted)}.empty.show{display:block}
+    .banner{margin-top:37px;border-radius:18px;padding:27px 30px;background:#233c2a;color:white;display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden;position:relative}.banner:after{content:"";position:absolute;right:17%;top:-110px;width:250px;height:250px;border:1px solid #ffffff24;border-radius:50%;box-shadow:0 0 0 30px #ffffff0a,0 0 0 60px #ffffff08}.banner h2{margin:0 0 7px;font-size:21px}.banner p{margin:0;color:#c2d2c2;font-size:12px}.banner a{position:relative;z-index:1;white-space:nowrap;padding:11px 16px;background:var(--lime);color:#203018;border-radius:10px;font-weight:800;font-size:12px}
+    .panel{margin-top:42px}.panel h2{margin:0 0 8px;font-size:23px;letter-spacing:-.7px}.panel > p{margin:0 0 18px;color:var(--muted);font-size:14px;line-height:1.7}.tips,.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tip,.review{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}.tip h3,.review h3{margin:0 0 8px;font-size:15px}.tip p,.review p{margin:0;color:var(--muted);font-size:13px;line-height:1.65}.review span{display:block;margin-top:12px;font-size:11px;font-weight:750;color:#5f8738}
+    .category-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-bottom:38px}.category-card{overflow:hidden;border:1px solid var(--line);border-radius:15px;background:#fff;text-align:center;transition:.2s}.category-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px #172b1710}.category-card img{display:block;width:100%;aspect-ratio:1;object-fit:cover}.category-card span{display:block;padding:10px 6px 12px;font-size:12px;font-weight:750;color:#46534a}.category-title{display:flex;align-items:end;justify-content:space-between;margin:4px 0 15px}.category-title h2{margin:0;font-size:22px;letter-spacing:-.6px}.category-title p{margin:6px 0 0;color:var(--muted);font-size:12px}.catalog-tools{display:flex;align-items:center;gap:10px}.catalog-tools select{min-width:150px;border:1px solid var(--line);border-radius:9px;padding:10px 12px;background:#fff;color:var(--ink);font:inherit;font-size:13px}.grid{align-items:start}.card{cursor:pointer}.cardart a{display:block;width:100%;height:100%}.badge{z-index:1}.rating{margin:7px 0 5px}.product-price{margin-top:7px}.cardbody .cardmeta{display:flex;align-items:center;justify-content:space-between;gap:7px;margin-top:10px;color:var(--muted);font-size:11px}.cardbody .open{margin-top:10px}.pager{display:flex;align-items:center;justify-content:center;gap:10px;margin:30px 0 8px}.pager button{border:1px solid var(--line);border-radius:9px;background:#fff;padding:9px 14px;font-size:12px;font-weight:750;cursor:pointer}.pager button:disabled{opacity:.45;cursor:default}.pager span{color:var(--muted);font-size:12px}.catalog-note{margin:15px 0;color:var(--muted);font-size:11px;line-height:1.6}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    .product-page{max-width:1240px;margin:0 auto;padding:24px 24px 70px}.detail-toolbar{display:flex;justify-content:space-between;align-items:center;gap:18px;color:var(--muted);font-size:12px}.detail-crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.detail-crumbs a:hover{color:#5f8738}.detail-stepper{display:flex;gap:16px;white-space:nowrap}.detail-stepper button{border:0;background:none;padding:5px 0;color:var(--muted);font:inherit;font-weight:700;cursor:pointer}.detail-stepper button:disabled{opacity:.4;cursor:default}.detail-layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr);gap:48px;margin:30px 0 66px}.detail-gallery{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;align-items:start}.detail-thumbs{display:grid;gap:9px}.detail-thumb{padding:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff;cursor:pointer}.detail-thumb.active{border:1px solid #7fac4b}.detail-thumb img{display:block;width:100%;aspect-ratio:1;object-fit:cover}.detail-image-wrap{position:relative;overflow:hidden;display:grid;place-items:center;min-height:360px;aspect-ratio:1;background:#fff;border:1px solid var(--line);border-radius:9px}.detail-image-wrap img{display:block;width:100%;height:100%;max-height:620px;object-fit:contain}.detail-info{padding-top:2px}.detail-info h1{margin:0 0 13px;font-size:clamp(26px,3vw,36px);line-height:1.1;letter-spacing:-1.2px}.detail-price{margin:0 0 10px;font-size:28px;font-weight:850;letter-spacing:-.6px}.detail-rating{display:flex;align-items:center;gap:10px;margin:0 0 20px;color:var(--muted);font-size:13px}.detail-rating .stars{color:#eeaa17;letter-spacing:1px;font-size:16px}.buy-button{display:flex;align-items:center;justify-content:center;min-height:48px;width:min(100%,300px);padding:0 22px;border:0;border-radius:99px;background:var(--lime);color:#203018;font-size:13px;font-weight:850;letter-spacing:.04em;text-transform:uppercase;transition:.2s}.buy-button:hover{background:#a8e754;transform:translateY(-1px)}.detail-description{max-width:510px;margin:34px 0 0;color:var(--muted);font-size:14px;line-height:1.75}.detail-sizes{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.detail-sizes span{border:1px solid var(--line);border-radius:6px;padding:7px 10px;font-size:12px;color:#4e5a50}.more-category{border-top:1px solid var(--line);padding-top:28px}.more-category h2{margin:0 0 18px;font-size:24px;letter-spacing:-.6px}.related-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}.related-grid .cardbody{padding:12px}.related-grid .cardbody p,.related-grid .cardmeta,.related-grid .cardbody .open{display:none}.detail-empty{padding:30px;border:1px dashed var(--line);border-radius:14px;background:#fff;color:var(--muted)}
+    .category-intro{padding:10px 0 24px}.category-crumbs{display:flex;align-items:center;gap:8px;margin-bottom:24px;color:var(--muted);font-size:12px}.category-crumbs a:hover{color:#5f8738}.category-intro-row{display:flex;align-items:end;justify-content:space-between;gap:20px}.category-intro h1{margin:0;font-size:clamp(30px,4vw,44px);letter-spacing:-1.7px;line-height:1.05}.category-intro p{margin:9px 0 0;color:var(--muted);font-size:14px;line-height:1.6}.back-catalog{border:1px solid var(--line);border-radius:10px;background:#fff;padding:11px 15px;color:#52624f;font-size:12px;font-weight:750;white-space:nowrap}.back-catalog:hover{border-color:#b8f36b;background:#f5faee}.category-view .category-grid,.category-view #categories,.category-view .hero,.category-view .banner,.category-view .panel,.category-view .catalog-note{display:none}.category-view .category-intro{display:block}.category-view main{padding-top:24px}
+    .alt-buy-options{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 0}.alt-buy-button{display:flex;align-items:center;justify-content:center;min-height:48px;min-width:165px;padding:0 18px;border-radius:7px;background:var(--lime);color:#203018;font-size:13px;font-weight:750;transition:.2s}.alt-buy-button:hover{background:#a8e754;transform:translateY(-1px)}
+    .discord-float{position:fixed;right:22px;bottom:24px;z-index:30;width:48px;height:48px;display:grid;place-items:center;border-radius:15px;background:#5865f2;color:#fff;box-shadow:0 8px 22px #20254530;transition:transform .2s,box-shadow .2s}.discord-float:hover{transform:translateY(-3px);box-shadow:0 12px 26px #20254545}.discord-float svg{width:27px;height:27px;display:block}
+    .product-photo{width:100%;height:100%;display:block;object-fit:cover}.rating{color:#edaa18;font-size:14px;letter-spacing:1px;margin:7px 0 5px}.product-price{font-size:15px;font-weight:800;color:#171b18}.cardbody{padding:13px 12px 14px}.cardbody h3{font-size:13px;line-height:1.35;min-height:35px}.cardbody p{font-size:11px;line-height:1.45;min-height:31px}.card .open{display:block;margin-top:9px;border:0;background:none;padding:0;color:#4f7a2e;font-size:11px;font-weight:800;cursor:pointer}
+    .footer{border-top:1px solid var(--line);padding:22px max(5vw,24px);display:flex;justify-content:space-between;color:#8a918a;font-size:11px;background:#fff}.footer a{margin-left:16px}
+    .modal{position:fixed;inset:0;background:#17211b73;display:none;align-items:center;justify-content:center;padding:20px;z-index:20}.modal.show{display:flex}.dialog{width:min(520px,100%);background:#fff;border-radius:20px;padding:24px;position:relative}.dialog .close{position:absolute;top:14px;right:14px;width:32px;height:32px;border:0;border-radius:50%;background:#f2f5f0;cursor:pointer}.dialog .art{height:140px;border-radius:14px;display:grid;place-items:center;font-size:58px;margin-bottom:16px}.dialog h2{margin:0 0 8px;font-size:22px}.dialog p{margin:0 0 12px;color:var(--muted);font-size:14px;line-height:1.7}.meta{display:flex;flex-wrap:wrap;gap:8px}.meta span{border-radius:99px;background:#f2f7ed;padding:6px 10px;font-size:11px;font-weight:750;color:#46553e}
+    @media(max-width:980px){.category-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.grid,.related-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.detail-layout{gap:28px}}
+    @media(max-width:760px){.topbar{height:62px}.nav{gap:14px}.nav a:nth-child(n+3):not(.lang){display:none}.hero{padding:58px 20px 48px}.hero p{font-size:14px}.pills{gap:8px}.pill{font-size:12px;padding:10px 13px}main{padding:28px 18px 65px}.grid,.tips,.reviews{grid-template-columns:repeat(3,1fr);gap:12px}.category-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.cardart{height:auto;aspect-ratio:1}.banner{padding:23px;align-items:flex-start;flex-direction:column}.banner a{margin-top:2px}.product-page{padding:18px 18px 55px}.detail-layout{grid-template-columns:1fr;gap:28px;margin:22px 0 45px}.detail-gallery{grid-template-columns:54px minmax(0,1fr);gap:12px}.detail-image-wrap{min-height:250px}.detail-info{padding:0}.related-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}}
+    @media(max-width:480px){.brand{font-size:16px}.nav{gap:10px}.nav a{font-size:12px}.nav a:nth-child(2){display:none}.lang{padding:8px 10px}.hero h1{font-size:36px}.hero{padding-top:48px}.sectionhead h2,.panel h2{font-size:20px}.grid,.tips,.reviews{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cardart{height:auto;aspect-ratio:1}.footer{gap:8px;flex-direction:column}.footer a{margin:0 12px 0 0}.detail-toolbar{align-items:flex-start;flex-direction:column}.detail-stepper{align-self:flex-end}.detail-gallery{grid-template-columns:42px minmax(0,1fr);gap:8px}.detail-info h1{font-size:27px}.detail-price{font-size:25px}.buy-button{width:100%}.related-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  </style>
+</head>
+<body>
+  <a class="discord-float" href="https://discord.gg/qDzHVyTPza" target="_blank" rel="noopener noreferrer" aria-label="Join our Discord server"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.7 5.2a17.8 17.8 0 0 0-4.4-1.4l-.5 1a16.5 16.5 0 0 0-5.6 0l-.5-1a17.8 17.8 0 0 0-4.4 1.4C1.5 9.3.8 13.4 1.2 17.4a18 18 0 0 0 5.4 2.7l1.2-2a11.7 11.7 0 0 1-1.9-.9l.5-.4a12.8 12.8 0 0 0 11.2 0l.5.4a11.7 11.7 0 0 1-1.9.9l1.2 2a18 18 0 0 0 5.4-2.7c.5-4.7-.8-8.8-3.1-12.2ZM8.8 14.9c-1.1 0-2-.9-2-2.1s.9-2.1 2-2.1 2 .9 2 2.1-.9 2.1-2 2.1Zm6.4 0c-1.1 0-2-.9-2-2.1s.9-2.1 2-2.1 2 .9 2 2.1-.9 2.1-2 2.1Z"/></svg></a>
+  <header class="topbar">
+    <a class="brand" href="#home"><img class="brandmark" src="logo.jpg" alt="pandabuy logo"> pandabuy</a>
+    <nav class="nav" aria-label="Main navigation"><a href="?category=all#home">Home</a><a href="?category=all#finds">Discover</a><a href="?category=all#categories">Categories</a><a href="?category=all#guide">Shopping guide</a><a href="?category=all#reviews">Reviews</a><a class="lang" href="#">English⌄</a></nav>
+  </header>
+  <section class="product-page" id="productPage" hidden>
+    <div class="detail-toolbar"><div class="detail-crumbs" id="detailCrumbs"></div><div class="detail-stepper"><button id="detailPrev" type="button">‹ Previous</button><button id="detailNext" type="button">Next ›</button></div></div>
+    <div class="detail-layout">
+      <div class="detail-gallery"><div class="detail-thumbs" id="detailThumbs"></div><div class="detail-image-wrap"><img id="detailImage" alt="" loading="eager"></div></div>
+      <div class="detail-info"><h1 id="detailTitle"></h1><div class="detail-price" id="detailPrice"></div><div class="detail-rating"><span class="stars" id="detailStars"></span><span id="detailQc"></span></div><a class="buy-button" id="buyButton" href="#" target="_blank" rel="noopener">Buy on Kakobuy</a><p class="detail-description" id="detailCopy"></p><div class="alt-buy-options"><a class="alt-buy-button" id="buyOopbuy" href="#" target="_blank" rel="noopener">Buy on Oopbuy</a><a class="alt-buy-button" id="buyHipobuy" href="#" target="_blank" rel="noopener">Buy on Hipobuy</a></div></div>
+    </div>
+    <section class="more-category"><h2 id="moreTitle">More in this category</h2><div class="related-grid" id="relatedCards"></div></section>
+  </section>
+  <section class="hero" id="home">
+    <span class="eyebrow"><i></i> CURATED FINDS · 2026</span>
+    <h1>Pandabuy Spreadsheet<br><span>2026</span></h1>
+    <p>Browse product photos, category collections, and price references from the Kakobuy spreadsheet catalog.</p>
+    <div class="pills" id="category-shortcuts">
+      <a class="pill active" href="?category=all#finds">All products</a>
+      <a class="pill" href="index.html?category=shoes">Shoes</a>
+      <a class="pill" href="index.html?category=t-shirts">T-Shirts</a>
+      <a class="pill" href="index.html?category=hoodies">Hoodies</a>
+      <a class="pill" href="index.html?category=jackets">Jackets</a>
+      <a class="pill" href="index.html?category=pants">Pants / Shorts</a>
+      <a class="pill" href="index.html?category=accessories">Accessories</a>
+      <a class="pill" href="#guide">Shopping guide</a>
+      <a class="pill" href="#reviews">Real reviews</a>
+    </div>
+  </section>
+  <main>
+    <section class="category-intro" id="categoryIntro" hidden><div class="category-crumbs"><a href="index.html">Home</a><span>/</span><a href="index.html?category=all#finds">Shop all</a><span>/</span><span id="categoryCrumb"></span></div><div class="category-intro-row"><div><h1 id="categoryHeading"></h1><p id="categoryDescription"></p></div><a class="back-catalog" href="index.html?category=all#categories">← All categories</a></div></section>
+    <div class="searchbox">
+      <div class="searchrow"><input id="search" type="search" placeholder="Search items, brands, or ideas…" aria-label="Search finds"><button id="searchBtn" type="button">Search</button></div>
+      <div class="suggestions"><span>Popular</span><button type="button">Dior B30</button><button type="button">Balenciaga Slides</button><button type="button">Nike Mind 001</button><button type="button">Air Jordan 4</button><button type="button">Crocs</button></div>
+    </div>
+    <div class="category-title" id="categories"><div><h2>Browse by category</h2><p>Choose a category to open its product grid</p></div><a class="viewall" href="?category=all#finds">Full catalog ↓</a></div>
+    <div class="category-grid" id="categoryGrid"></div>
+    <div class="sectionhead" id="finds"><div><h2 id="catalogTitle">All finds on Kakobuy Spreadsheet</h2><p id="resultCount">Loading the full catalog…</p></div><div class="catalog-tools"><label for="sortBy" class="sr-only">Sort products</label><select id="sortBy" aria-label="Sort products"><option value="default">Default sorting</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="rating-desc">Top rated</option></select></div></div>
+    <div class="empty" id="empty">No finds match that search. Try another keyword or view all picks.</div>
+    <div class="grid" id="cards" aria-live="polite"></div>
+    <div class="pager" id="pager"></div>
+    <p class="catalog-note">7,099 products indexed from <a href="https://github.com/qjy0126/kakobuyqcsheets" target="_blank" rel="noopener">qjy0126/kakobuyqcsheets</a>. Product images load from the source catalog as needed. Titles, prices, availability and seller links may change; verify the live listing before ordering.</p>
+    <section class="banner"><div><h2>First time here? Start with the shopping guide</h2><p>Check fit, fabric, and seller notes before you save a find.</p></div><a href="#guide">Browse the beginner guide →</a></section>
+    <section class="panel" id="guide">
+      <h2>Shopping guide</h2>
+      <p>Use these checks before you save or buy a piece. They keep the list useful and help you skip items that will not fit your wardrobe.</p>
+      <div class="tips">
+        <article class="tip"><h3>Start with fit</h3><p>Compare the size chart with a piece you already own. Note whether the cut is slim, regular, or oversized.</p></article>
+        <article class="tip"><h3>Read the fabric notes</h3><p>Look for material, weight, and care details. A heavier tee or a lined jacket will wear differently from a summer layer.</p></article>
+        <article class="tip"><h3>Save first, decide later</h3><p>Heart the finds you like, then compare color, category, and everyday use before you commit.</p></article>
+      </div>
+    </section>
+    <section class="panel" id="reviews">
+      <h2>Real reviews</h2>
+      <p>Short notes from people using the list for everyday outfits, not one-off hauls.</p>
+      <div class="reviews">
+        <article class="review"><h3>Easy weekday sneakers</h3><p>The retro runners work with jeans and tailored pants. I saved them after checking the sole height.</p><span>Saved in Sneakers</span></article>
+        <article class="review"><h3>A tee that actually layers</h3><p>The heavyweight white tee sits well under the coach jacket. The oversized cut was the deciding detail.</p><span>Saved in Everyday basics</span></article>
+        <article class="review"><h3>Weekend bag, not a tote</h3><p>The shoulder bag holds a phone, keys, and a light layer. Good size for a short trip.</p><span>Saved in Bags & accessories</span></article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><span>© Pandabuy Spreadsheet 2026 · Curated for curiosity</span><span><a href="#home">About</a><a href="#guide">Guide</a><a href="#reviews">Reviews</a></span></footer>
+  <script src="data/products.js"></script>
+  <script>
+    const allProducts = window.KAKOBUY_PRODUCTS || [];
+    const categoryLabels = {all:'All products',shoes:'Shoes','t-shirts':'T-Shirts',hoodies:'Hoodies',jackets:'Jackets',pants:'Pants / Shorts',headwear:'Headwear',sets:'Sets',underwear:'Underwear',jersey:'Jersey',accessories:'Accessories',other:'Other stuff',glasses:'Glasses',watches:'Watches',bricks:'Bricks',perfume:'Perfume'};
+    const categoryImages = {shoes:'categories/shoes.jpg','t-shirts':'categories/t-shirts.jpg',hoodies:'categories/hoodies.jpg',jackets:'categories/jackets.jpg',pants:'categories/pants-shorts.jpg',headwear:'categories/headwear.jpg',sets:'categories/sets.jpg',underwear:'categories/underpants.jpg',jersey:'categories/jersey.jpg',accessories:'categories/accessories.jpg',other:'categories/other-stuff.jpg',all:'categories/all-product.jpg'};
+    const categoryOrder = ['shoes','t-shirts','hoodies','jackets','pants','headwear','sets','underwear','jersey','accessories','other','glasses','watches','bricks','perfume'];
+    const imageBase = 'https://kakobuyqcsheets.com/';
+    const pageSize = 48;
+    const search = document.querySelector('#search');
+    const cards = document.querySelector('#cards');
+    const empty = document.querySelector('#empty');
+    const resultCount = document.querySelector('#resultCount');
+    const catalogTitle = document.querySelector('#catalogTitle');
+    const categoryGrid = document.querySelector('#categoryGrid');
+    const pager = document.querySelector('#pager');
+    const params = new URLSearchParams(location.search);
+    let activeFilter = categoryLabels[params.get('category')] ? params.get('category') : 'all';
+    let currentPage = Math.max(1, Number(params.get('page')) || 1);
+    let activeProduct = null;
+    const categoryCounts = allProducts.reduce((counts, product) => { counts[product.category] = (counts[product.category] || 0) + 1; return counts; }, {});
+
+    function escapeHtml(value) {
+      return String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+    }
+
+    function productImage(product) {
+      const path = String(product.image || '');
+      return /^img\/products\/[\w.-]+\.webp$/i.test(path) ? imageBase + path : 'categories/all-product.jpg';
+    }
+
+    function localPageUrl(values) {
+      return `index.html?${new URLSearchParams(values).toString()}`;
+    }
+
+    function renderCategories() {
+      const available = categoryOrder.filter(category => categoryCounts[category]);
+      categoryGrid.innerHTML = available.map(category => {
+        const sample = allProducts.find(product => product.category === category);
+        const image = categoryImages[category] || (sample ? productImage(sample) : categoryImages.all);
+        const count = categoryCounts[category];
+        return `<a class="category-card" href="${localPageUrl({category})}"><img src="${escapeHtml(image)}" alt="${escapeHtml(categoryLabels[category])}" loading="lazy"><span>${escapeHtml(categoryLabels[category])} · ${count.toLocaleString()}</span></a>`;
+      }).join('') + `<a class="category-card" href="${localPageUrl({category:'all'})}#finds"><img src="${categoryImages.all}" alt="All products" loading="lazy"><span>All products · ${allProducts.length.toLocaleString()}</span></a>`;
+    }
+
+    function filteredProducts() {
+      const query = search.value.trim().toLocaleLowerCase();
+      let result = allProducts.filter(product => {
+        const categoryMatch = activeFilter === 'all' || product.category === activeFilter;
+        const terms = [product.title, product.collection, product.category].filter(Boolean).join(' ').toLocaleLowerCase();
+        return categoryMatch && (!query || terms.includes(query));
+      });
+      const sort = document.querySelector('#sortBy').value;
+      if (sort === 'price-asc') result.sort((a,b) => (Number(a.price) || Infinity) - (Number(b.price) || Infinity));
+      if (sort === 'price-desc') result.sort((a,b) => (Number(b.price) || 0) - (Number(a.price) || 0));
+      if (sort === 'rating-desc') result.sort((a,b) => (Number(b.rating) || 0) - (Number(a.rating) || 0));
+      return result;
+    }
+
+    function cardMarkup(product) {
+      const category = categoryLabels[product.category] || product.category || 'Find';
+      const price = Number.isFinite(Number(product.price)) ? `$${Number(product.price).toFixed(2)}` : '—';
+      const rating = Number.isFinite(Number(product.rating)) ? `<div class="rating" aria-label="${Number(product.rating).toFixed(1)} out of 5 stars">★ ${Number(product.rating).toFixed(1)}</div>` : '';
+      const badge = product.qc ? 'QC photos' : category;
+      const img = productImage(product);
+      return `<article class="card" data-id="${escapeHtml(product.id)}"><div class="cardart"><img class="product-photo" src="${escapeHtml(img)}" alt="${escapeHtml(product.title)}" loading="lazy" onerror="this.onerror=null;this.src='categories/all-product.jpg'"><span class="badge">${escapeHtml(badge)}</span><button class="heart" type="button" aria-label="Save">♡</button></div><div class="cardbody"><h3>${escapeHtml(product.title)}</h3><p>${escapeHtml(product.collection || category)}</p>${rating}<div class="product-price">${price}</div><div class="cardmeta"><span>${escapeHtml(category)}</span></div><a class="open" href="${localPageUrl({category:product.category,item:product.id})}">View details →</a></div></article>`;
+    }
+
+    function syncUrl() {
+      const next = new URL(location.href);
+      if (activeFilter === 'all') next.searchParams.delete('category'); else next.searchParams.set('category', activeFilter);
+      if (currentPage === 1) next.searchParams.delete('page'); else next.searchParams.set('page', String(currentPage));
+      try { history.replaceState({}, '', next); } catch (error) {}
+    }
+
+    function render() {
+      const result = filteredProducts();
+      const isCategoryPage = activeFilter !== 'all';
+      document.body.classList.toggle('category-view', isCategoryPage);
+      if (isCategoryPage && location.hash) {
+        try { history.replaceState({}, '', `${location.pathname}${location.search}`); } catch (error) {}
+      }
+      document.querySelector('#categoryIntro').hidden = !isCategoryPage;
+      if (isCategoryPage) {
+        const categoryName = categoryLabels[activeFilter] || 'Products';
+        document.querySelector('#categoryCrumb').textContent = categoryName;
+        document.querySelector('#categoryHeading').textContent = categoryName;
+        document.querySelector('#categoryDescription').textContent = `Explore ${result.length.toLocaleString()} ${categoryName.toLowerCase()} finds. Open any item to view its photos, price, and details.`;
+      }
+      const pageCount = Math.max(1, Math.ceil(result.length / pageSize));
+      currentPage = Math.min(currentPage, pageCount);
+      const start = (currentPage - 1) * pageSize;
+      const items = result.slice(start, start + pageSize);
+      const categoryName = categoryLabels[activeFilter] || 'All products';
+      catalogTitle.textContent = activeFilter === 'all' ? 'All finds on Kakobuy Spreadsheet' : `${categoryName} on Kakobuy Spreadsheet`;
+      resultCount.textContent = result.length ? `Showing ${start + 1}–${Math.min(start + pageSize, result.length)} of ${result.length.toLocaleString()} results` : 'No products match your search';
+      cards.innerHTML = items.map(cardMarkup).join('');
+      empty.classList.toggle('show', result.length === 0);
+      pager.innerHTML = result.length > pageSize ? `<button type="button" id="prevPage" ${currentPage <= 1 ? 'disabled' : ''}>← Previous</button><span>Page ${currentPage} of ${pageCount}</span><button type="button" id="nextPage" ${currentPage >= pageCount ? 'disabled' : ''}>Next →</button>` : '';
+      document.querySelector('#prevPage')?.addEventListener('click', () => { currentPage -= 1; render(); window.scrollTo({top:document.querySelector('#finds').offsetTop - 90,behavior:'smooth'}); });
+      document.querySelector('#nextPage')?.addEventListener('click', () => { currentPage += 1; render(); window.scrollTo({top:document.querySelector('#finds').offsetTop - 90,behavior:'smooth'}); });
+      cards.querySelectorAll('.open,.cardart').forEach(target => target.addEventListener('click', event => { if (event.target.closest('.heart')) return; event.preventDefault(); const card = target.closest('.card'); showProduct(allProducts.find(product => product.id === card.dataset.id)); }));
+      cards.querySelectorAll('.heart').forEach(button => button.addEventListener('click', event => { event.stopPropagation(); button.textContent = button.textContent === '♡' ? '♥' : '♡'; button.style.color = button.textContent === '♥' ? '#e06464' : ''; }));
+      syncUrl();
+    }
+
+    function showListing() {
+      document.querySelector('.hero').hidden = false;
+      document.querySelector('main').hidden = false;
+      document.querySelector('#productPage').hidden = true;
+      activeProduct = null;
+    }
+
+    function kakobuyUrl(product) {
+      if (!/^https?:\/\//i.test(product.sourceUrl || '')) return '#';
+      const destination = new URL('https://item2.kakobuy.com/item/details');
+      destination.searchParams.set('url', product.sourceUrl);
+      destination.searchParams.set('affcode', '9v88f');
+      return destination.href;
+    }
+
+    function agentProductUrls(product) {
+      try {
+        const source = new URL(product.sourceUrl);
+        const host = source.hostname.toLowerCase();
+        const platform = /1688/.test(host) ? {oop:'0',hipo:'1688'} : /taobao|tmall/.test(host) ? {oop:'1',hipo:'taobao'} : /weidian/.test(host) ? {oop:'2',hipo:'weidian'} : null;
+        if (!platform) return {oopbuy:'#',hipobuy:'#'};
+        const id = source.searchParams.get('itemID') || source.searchParams.get('id') || source.pathname.match(/(?:offer\/|\/)(\d+)(?:\.html?)?$/i)?.[1];
+        if (!id) return {oopbuy:'#',hipobuy:'#'};
+        const oopbuy = new URL(`https://oopbuy.com/product/${platform.oop}/${encodeURIComponent(id)}`);
+        oopbuy.searchParams.set('inviteCode', 'R28A1X6T7');
+        const hipobuy = new URL(`https://hipobuy.com/product/${platform.hipo}/${encodeURIComponent(id)}`);
+        hipobuy.searchParams.set('inviteCode', 'FINDS25');
+        return {
+          oopbuy:oopbuy.href,
+          hipobuy:hipobuy.href
+        };
+      } catch (error) {
+        return {oopbuy:'#',hipobuy:'#'};
+      }
+    }
+
+    function showProduct(product, updateAddress = true) {
+      if (!product) return;
+      activeProduct = product;
+      activeFilter = product.category;
+      const categoryName = categoryLabels[product.category] || product.category || 'Products';
+      const categoryHref = `${localPageUrl({category:product.category})}#finds`;
+      const list = allProducts.filter(item => item.category === product.category);
+      const productIndex = list.findIndex(item => item.id === product.id);
+      const imageElement = document.querySelector('#detailImage');
+      const gallery = Array.isArray(product.gallery) && product.gallery.length ? product.gallery : [product.image];
+      const imageUrl = imagePath => /^img\/products\/[\w.-]+\.webp$/i.test(String(imagePath || '')) ? imageBase + imagePath : 'categories/all-product.jpg';
+      imageElement.src = imageUrl(gallery[0]);
+      imageElement.alt = product.title || '';
+      imageElement.onerror = () => { imageElement.onerror = null; imageElement.src = 'categories/all-product.jpg'; };
+      document.querySelector('#detailTitle').textContent = product.title || 'Product details';
+      document.querySelector('#detailPrice').textContent = Number.isFinite(Number(product.price)) ? `$${Number(product.price).toFixed(2)}` : '—';
+      const rating = Number.isFinite(Number(product.rating)) ? Number(product.rating) : null;
+      document.querySelector('#detailStars').textContent = rating === null ? '' : `${'★'.repeat(Math.max(0,Math.min(5,Math.round(rating))))}${'☆'.repeat(5-Math.max(0,Math.min(5,Math.round(rating))))} ${rating.toFixed(1)}`;
+      document.querySelector('#detailQc').textContent = product.qc ? 'QC photos on this find' : 'Product listing';
+      document.querySelector('#detailCopy').textContent = `${product.collection ? product.collection + ' · ' : ''}${categoryName} find from the catalog. Check the current listing for available options and details.`;
+      document.querySelector('#buyButton').href = kakobuyUrl(product);
+      const alternativeUrls = agentProductUrls(product);
+      document.querySelector('#buyOopbuy').href = alternativeUrls.oopbuy;
+      document.querySelector('#buyHipobuy').href = alternativeUrls.hipobuy;
+      document.querySelector('#detailCrumbs').innerHTML = `<a href="?category=all#home">Home</a><span>/</span><a href="?category=all#finds">Shop</a><span>/</span><a href="${categoryHref}">${escapeHtml(categoryName)}</a><span>/</span><span>${escapeHtml(product.title)}</span>`;
+      const thumbs = document.querySelector('#detailThumbs');
+      thumbs.innerHTML = gallery.map((image, index) => `<button class="detail-thumb ${index === 0 ? 'active' : ''}" type="button" aria-label="View product photo ${index+1}"><img src="${escapeHtml(imageUrl(image))}" alt="" loading="lazy"></button>`).join('');
+      thumbs.querySelectorAll('.detail-thumb').forEach((button, index) => button.addEventListener('click', () => {
+        imageElement.src = imageUrl(gallery[index]);
+        thumbs.querySelectorAll('.detail-thumb').forEach(thumb => thumb.classList.remove('active'));
+        button.classList.add('active');
+      }));
+      document.querySelector('#detailPrev').disabled = productIndex <= 0;
+      document.querySelector('#detailNext').disabled = productIndex < 0 || productIndex >= list.length - 1;
+      document.querySelector('#moreTitle').textContent = `More in ${categoryName}`;
+      const related = list.filter(item => item.id !== product.id).slice(0,6);
+      document.querySelector('#relatedCards').innerHTML = related.map(cardMarkup).join('') || '<p class="detail-empty">No more items in this category.</p>';
+      document.querySelectorAll('#relatedCards .cardart,#relatedCards .open').forEach(target => target.addEventListener('click', event => {
+        if (event.target.closest('.heart')) return;
+        event.preventDefault();
+        const card = target.closest('.card');
+        showProduct(allProducts.find(item => item.id === card.dataset.id));
+      }));
+      document.querySelectorAll('#relatedCards .heart').forEach(button => button.addEventListener('click', event => { event.stopPropagation(); button.textContent = button.textContent === '♡' ? '♥' : '♡'; button.style.color = button.textContent === '♥' ? '#e06464' : ''; }));
+      document.querySelector('.hero').hidden = true;
+      document.querySelector('main').hidden = true;
+      document.querySelector('#productPage').hidden = false;
+      if (updateAddress) {
+        const next = new URL(location.href);
+        next.searchParams.set('category', product.category);
+        next.searchParams.set('item', product.id);
+        next.hash = '';
+        try { history.pushState({}, '', next); } catch (error) { location.href = next.href; return; }
+      }
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
+
+    renderCategories();
+    render();
+    if (location.hash === '#finds' && activeFilter === 'all') requestAnimationFrame(() => document.querySelector('#finds').scrollIntoView());
+    const initialItem = params.get('item');
+    if (initialItem) showProduct(allProducts.find(product => product.id === initialItem), false);
+    document.querySelector('#sortBy').addEventListener('change', () => { currentPage = 1; render(); });
+    function openSearchResults(query = search.value) {
+      const destination = new URL('search.html', location.href);
+      destination.searchParams.set('q', query.trim());
+      location.href = destination.href;
+    }
+    document.querySelector('#searchBtn').addEventListener('click', () => openSearchResults());
+    search.addEventListener('keydown', event => { if (event.key === 'Enter') { event.preventDefault(); openSearchResults(); } });
+    document.querySelectorAll('.suggestions button').forEach(button => button.addEventListener('click', () => openSearchResults(button.textContent)));
+    document.querySelector('#detailPrev').addEventListener('click', () => { const list = allProducts.filter(item => item.category === activeProduct?.category); const index = list.findIndex(item => item.id === activeProduct?.id); if (index > 0) showProduct(list[index-1]); });
+    document.querySelector('#detailNext').addEventListener('click', () => { const list = allProducts.filter(item => item.category === activeProduct?.category); const index = list.findIndex(item => item.id === activeProduct?.id); if (index >= 0 && index < list.length-1) showProduct(list[index+1]); });
+    window.addEventListener('popstate', () => {
+      const state = new URLSearchParams(location.search);
+      const item = state.get('item');
+      if (item) showProduct(allProducts.find(product => product.id === item), false);
+      else { activeFilter = categoryLabels[state.get('category')] ? state.get('category') : 'all'; currentPage = Math.max(1,Number(state.get('page')) || 1); showListing(); render(); }
+    });
+  </script>
+</body>
+</html>
